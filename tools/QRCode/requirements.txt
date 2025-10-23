@@ -1,0 +1,8 @@
+# 二维码生成器依赖包
+# 如果安装失败，请尝试以下命令：
+# pip install --upgrade pip
+# pip install Pillow
+# pip install qrcode[pil]
+
+Pillow>=8.0.0
+qrcode[pil]>=7.0.0
